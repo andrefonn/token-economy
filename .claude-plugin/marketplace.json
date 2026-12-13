@@ -1,0 +1,16 @@
+{
+  "name": "token-economy",
+  "owner": {
+    "name": "andrefonn"
+  },
+  "metadata": {
+    "description": "Firewall de economia de tokens para Claude Code (skill + hook + MCP)."
+  },
+  "plugins": [
+    {
+      "name": "token-economy",
+      "source": "./",
+      "description": "Firewall de economia de tokens: skill + hook guardião + servidor MCP."
+    }
+  ]
+}

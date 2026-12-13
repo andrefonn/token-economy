@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+# dados locais gerados em uso (ledger, telemetria, logs)
+.agent/
+saidas/
+.mcp.json
+.claude/settings.local.json

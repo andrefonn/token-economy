@@ -1,0 +1,13 @@
+{
+  "name": "token-economy",
+  "version": "0.2.1",
+  "description": "Firewall de economia de tokens para Claude Code: filtra saída de builds/testes, bloqueia leitura bruta de arquivos grandes e mede a economia.",
+  "author": { "name": "andrefonn", "url": "https://github.com/andrefonn" },
+  "homepage": "https://github.com/andrefonn/token-economy",
+  "repository": "https://github.com/andrefonn/token-economy",
+  "license": "MIT",
+  "keywords": ["tokens", "context", "hooks", "mcp", "skill"],
+  "mcpServers": {
+    "token-economy": { "command": "te-mcp", "args": [] }
+  }
+}
